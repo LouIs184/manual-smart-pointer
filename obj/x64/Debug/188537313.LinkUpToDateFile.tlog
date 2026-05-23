@@ -1,0 +1,1 @@
+g++ -o "/home/netLearner/projects/SmartPtr/bin/x64/Debug/SmartPtr.out" -Wl,--no-undefined -Wl,-z,relro -Wl,-z,now -Wl,-z,noexecstack /home/netLearner/projects/SmartPtr/obj/x64/Debug/test.o
