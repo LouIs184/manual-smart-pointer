@@ -1,5 +1,0 @@
-D:\Develop\CLearn\develop\SmartPtr\SmartPtr\test.cpp|639145464528637306|/home/netLearner/projects/SmartPtr/||g++ -c -x c++ /home/netLearner/projects/SmartPtr/test.cpp -g2 -gdwarf-2 -o "/home/netLearner/projects/SmartPtr/obj/x64/Debug/test.o" -Wall -Wswitch -W"no-deprecated-declarations" -W"empty-body" -Wconversion -W"return-type" -Wparentheses -W"no-format" -Wuninitialized -W"unreachable-code" -W"unused-function" -W"unused-value" -W"unused-variable" -O0 -fno-strict-aliasing -fno-omit-frame-pointer -fthreadsafe-statics -fexceptions -frtti -std=c++11
-D:\Develop\CLearn\develop\SmartPtr\SmartPtr\shared_ptr.h|639145500462564738|/home/netLearner/projects/SmartPtr/|| 
-D:\Develop\CLearn\develop\SmartPtr\SmartPtr\smart_ptr.h|639145464278632472|/home/netLearner/projects/SmartPtr/|| 
-D:\Develop\CLearn\develop\SmartPtr\SmartPtr\unique_ptr.h|639145463741952277|/home/netLearner/projects/SmartPtr/|| 
-D:\Develop\CLearn\develop\SmartPtr\SmartPtr\weak_ptr.h|639145464050393982|/home/netLearner/projects/SmartPtr/|| 
